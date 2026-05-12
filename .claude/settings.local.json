@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/lexi.monaghan/.nvm/versions/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/lexi.monaghan/.volta/bin/**)",
+      "Bash(command -v npx)",
+      "Bash(npm install *)",
+      "Bash(npm uninstall *)",
+      "Bash(cd \"/Users/lexi.monaghan/Desktop/Fav Mentions\" && rm -rf src/lib/supabase.ts src/lib/auth.ts src/middleware.ts src/app/login src/app/api/auth src/app/api/export src/app/api/mentions/\\\\[id\\\\] src/app/api/scan-history src/components/ScanHistory.tsx && echo \"Done\")",
+      "Bash(npm run *)"
+    ]
+  }
+}

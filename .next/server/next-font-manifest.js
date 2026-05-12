@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST='{"pages":{},"app":{"/Users/lexi.monaghan/Desktop/Fav Mentions/src/app/layout":["static/media/d3ebbfd689654d3a-s.p.woff2","static/media/db96af6b531dc71f-s.p.woff2","static/media/98e207f02528a563-s.p.woff2","static/media/37786be940ec402b-s.p.woff2","static/media/8a1d8947e5852e30-s.p.woff2"]},"appUsingSizeAdjust":true,"pagesUsingSizeAdjust":false}';
